@@ -3,6 +3,9 @@
      Chấp nhận = phán quyết nghiệm thu TẤT ĐỊNH XANH (AGENT.md §4.1). /code-review BẮT BUỘC chạy trước
      merge nhưng chỉ SINH finding — xử lý hết ở mục cuối (GIT-FLOW.md § "Năm cổng", G4). -->
 
+## Kết luận (đỉnh — 1–2 câu: PR này làm gì, kết quả, cần reviewer quyết gì)
+
+
 Closes #<NN>
 <!-- Chạm >1 repo? Đóng Issue ở repo khác: Closes owner/repo#N (MULTI-REPO.md) -->
 

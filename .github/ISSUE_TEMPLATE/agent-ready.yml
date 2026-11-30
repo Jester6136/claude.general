@@ -2,6 +2,13 @@ name: "agent-ready — việc code được ngay"
 description: "Story cho agent làm. Xem GIT-FLOW.md §11b — SPEC bất biến trong phiên, PLAN sửa được giữa chừng."
 labels: ["agent-ready"]
 body:
+  - type: textarea
+    id: conclusion
+    attributes:
+      label: "Kết luận (đỉnh — 1–2 câu: việc gì, vì sao, xong khi nào)"
+      description: "Nguyên tắc Kim tự tháp (CLAUDE.md L8): câu đầu đứng một mình cũng đủ hiểu."
+    validations:
+      required: true
   - type: markdown
     attributes:
       value: |
