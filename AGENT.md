@@ -7,12 +7,27 @@
 > `CLAUDE.md` cạnh nó. Hai file, hai việc, đừng trộn. File này chỉ tự có hiệu lực mỗi phiên nhờ dòng
 > bootstrap ở `CLAUDE.md` §0.5.
 
-**Mục lục:** §1 ranh giới hành động · §2 trước khi đổi hạ tầng/bảo mật · §3 ghi issue — một nguồn sự
+**Mục lục:** **§0 giao tiếp theo Pyramid Principle [BẮT BUỘC]** · §1 ranh giới hành động · §2 trước khi đổi hạ tầng/bảo mật · §3 ghi issue — một nguồn sự
 thật · **§4 test & NGHIỆM THU TẤT ĐỊNH (N0/N1/N2 · UI qua Playwright)** · §5 commit/push · **§6 bằng chứng trước khi tuyên
 bố (tự-review bắt buộc)** · §7 vòng lặp Issue→PR (chi tiết ở `GIT-FLOW.md`, chỉ đọc khi đã chọn O7-A) ·
 **§8 research web (học thuật + industry) — TỰ ĐỘNG trước khi chốt phương án/root-cause khó** · **§9 đặt
 tên trong code/file LUÔN tiếng Anh** · **§10 việc chạy nền: không vòng chờ, dọn tác vụ nền trước khi báo xong** · **§11 điều phối nhiều agent: token,
 chất lượng, tốc độ**.
+
+---
+
+## 0. [BẮT BUỘC] Giao tiếp và viết theo Nguyên tắc Kim tự tháp (Pyramid Principle)
+
+Mọi thứ bạn viết cho người khác đọc — trả lời chủ dự án, Issue, comment, PR, báo cáo thí nghiệm, HANDOFF — theo
+**đỉnh → thân → đáy** (`CLAUDE.md` L8, nguồn duy nhất của định nghĩa):
+
+1. **Đỉnh:** câu đầu là kết luận/điều quan trọng nhất; cần người quyết thì nêu **câu hỏi + khuyến nghị** ngay đầu.
+2. **Thân:** 3–4 ý cùng loại trả lời "Vì sao?" / "Làm thế nào?", mỗi ý mở bằng một câu tiêu đề.
+3. **Đáy:** số liệu (có mẫu số), lệnh, liên kết nằm dưới ý nó chứng minh.
+4. **Thuật ngữ, tên kho, viết tắt lần đầu: giải thích một cụm ngắn.** Không kể theo dòng thời gian, không để kết luận ở cuối.
+5. Trước khi gửi tự hỏi: câu đầu đứng một mình có đủ hiểu không? có khuyến nghị + việc cần quyết không? ý thân ≤ 4 và cùng loại không? số nào thiếu mẫu số/nguồn không? thuật ngữ lần đầu đã giải thích chưa?
+
+Issue/PR/comment mở đầu bằng `**Kết luận:** …` (+ `**Cần quyết:** …`).
 
 ---
 

@@ -12,7 +12,7 @@
 > matrix, quy trình duyệt đầy đủ. Không bộ nào "đúng hơn" bộ nào — chúng đúng với quy mô của chúng.
 > §2 dạy cách **chọn quy mô**, thay vì chép mù một bộ.
 
-**Mục lục:** §0 cách đọc · **§0.5 bootstrap `AGENT.md` [BẮT BUỘC]** · **§1 bảy luật bất di bất dịch** · §2
+**Mục lục:** §0 cách đọc · **§0.5 bootstrap `AGENT.md` [BẮT BUỘC]** · **§1 tám luật bất di bất dịch** · §2
 chọn quy mô S/M/L · §3 Tier 0 (4 file luôn có) · §4 danh mục theo tầng · §5 khuôn mẫu copy-paste · §6 kỷ
 luật số · §6b pipeline AI (chi tiết ở **`AI-PIPELINE.md`**) · §7 vòng đời + DoD · §8 ép
 bằng máy · §9 tra triệu chứng→luật · §10 Sprint 0 · **§11 các tuỳ chọn [OPT]** · §11b git làm hệ quản lý
@@ -35,7 +35,7 @@ việc (chi tiết ở **`GIT-FLOW.md`** cạnh file này — chỉ đọc khi �
 **Về mức độ chắc chắn — nói thẳng để bạn tự cân:**
 - Luật L1–L4 và bộ chuẩn ở §4 là **thực hành ngành đã được chuẩn hoá** (DDD Ubiquitous Language, ADR
   Nygard, ISO 29148/25010/42010). Không phải phát minh của file này.
-- Luật L5–L7 và §6 (kỷ luật số) đúc từ **sự cố quan sát trực tiếp** trên 2 project — mẫu nhỏ (n=2), nên
+- Luật L5–L8 và §6 (kỷ luật số) đúc từ **sự cố quan sát trực tiếp** trên 2 project — mẫu nhỏ (n=2), nên
   hãy đọc chúng như *"đây là lỗi có thật, đây là cơ chế chặn"*, không phải quy luật phổ quát. Mỗi chỗ có
   ghi rõ tiền lệ để bạn tự đánh giá nó có áp vào bối cảnh của bạn không.
 - Con số cụ thể trong file (66,4%→45,0%; 84/125 tệp; 90,5%; 337 lỗi lint) là **số đo thật đã ghi lại**,
@@ -59,7 +59,7 @@ hội thoại thì không.
 
 ---
 
-## 1. Bảy luật bất di bất dịch (không phụ thuộc quy mô)
+## 1. Tám luật bất di bất dịch (không phụ thuộc quy mô)
 
 Đây là phần **kỷ luật**, không phải khối lượng — project 1 người hay 10 người đều áp như nhau.
 
@@ -132,6 +132,21 @@ File trạng thái (`HANDOFF.md`, `PROGRESS.md`) luôn cũ hơn thực tế. B�
 Một câu trong tài liệu không chặn được ai. Chuyển thành ràng buộc kiểm được (§8). Câu hỏi tự vấn mỗi khi
 viết một dòng "phải/không được": *"dòng này có thể thành một check trong `make check` không?"* — nếu có,
 viết check, rồi tài liệu chỉ còn nhiệm vụ giải thích **vì sao**.
+
+### L8. [BẮT BUỘC] Giao tiếp và viết theo Nguyên tắc Kim tự tháp (Pyramid Principle)
+Áp cho MỌI thứ người khác phải đọc để hiểu hoặc để quyết: câu trả lời cho chủ dự án, thân Issue và comment,
+mô tả PR, báo cáo thí nghiệm, HANDOFF, ADR, tài liệu. Ba tầng, đọc từ trên xuống:
+
+| Tầng | Là gì | Quy tắc |
+|---|---|---|
+| **Đỉnh** | Kết luận / điều quan trọng nhất / đề xuất | Câu ĐẦU TIÊN. Cần người quyết ⇒ nêu **câu hỏi + khuyến nghị** ngay đầu. Đọc riêng câu đầu cũng đủ hiểu "chuyện gì đã xảy ra, cần gì". |
+| **Thân** | 3–4 luận điểm trả lời "Vì sao?" hoặc "Làm thế nào?" | Cùng một loại (không trộn nguyên nhân với việc cần làm), sắp có thứ tự (tầm quan trọng, trình tự hoặc cấu trúc), mỗi ý mở bằng một câu tiêu đề. |
+| **Đáy** | Số liệu, bằng chứng, lệnh, liên kết | Nằm dưới đúng ý nó chứng minh; con số có mẫu số (§6); chi tiết dài đưa xuống cuối hoặc sang file/Issue và chỉ trỏ tới. |
+
+- **Không kể theo dòng thời gian** ("trước hết… rồi… cuối cùng") trừ khi người đọc hỏi diễn biến; không để kết luận ở cuối.
+- **Thuật ngữ, tên kho, viết tắt dùng lần đầu: giải thích một cụm ngắn** (định nghĩa gốc ở Glossary — L2). Người đọc thiếu ngữ cảnh sẽ hiểu sai thứ tự và vai trò; hỏi lại vì câu trả lời không nói rõ là chi phí thật.
+- **Tự kiểm 5 câu trước khi gửi:** (1) câu đầu đứng một mình có đủ hiểu không? (2) có khuyến nghị và việc cần người quyết không? (3) các ý thân cùng loại và ≤ 4 không? (4) mỗi con số có mẫu số/nguồn không? (5) thuật ngữ lần đầu đã giải thích chưa?
+- **Khuôn Issue/PR/comment:** dòng đầu `**Kết luận:** …` (+ `**Cần quyết:** …` nếu có) → các ý thân (tiêu đề in đậm) → bảng/lệnh/bằng chứng ở dưới. Các mẫu Issue và PR trong `.github/` đã có sẵn ô "Kết luận" ở đầu: điền trước, rồi mới viết phần còn lại.
 
 ---
 
@@ -354,6 +369,7 @@ doccheck:    ; markdownlint docs/ && python scripts/check_doc_ids.py
 | "Chắc chạy được" → hoá ra route chưa hề tồn tại, scrape 404 nhiều tuần | L5 |
 | Phiên sau tin file trạng thái cũ rồi làm lại việc đã xong | L6 |
 | Bất biến kiến trúc bị phá dần dù tài liệu ghi rõ | L7 + §8 |
+| Chủ dự án hiểu nhầm / phải hỏi lại vì câu trả lời không nói trước kết luận, không giải thích thuật ngữ lần đầu | L8 (Pyramid) |
 | Số đẹp mà sai (66,4% → 45,0%) | §6.1–6.2 |
 | Tinh chỉnh ngưỡng mãi không cải thiện | §6.8 |
 | PR lúc đạt lúc không dù code không đổi (nghiệm thu bằng output LLM / LLM-review) | L5 + `AGENT.md` §4.1 |

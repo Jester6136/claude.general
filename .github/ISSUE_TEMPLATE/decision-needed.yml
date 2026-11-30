@@ -2,6 +2,13 @@ name: "decision-needed — đầu vào của một ADR"
 description: "Quyết định kiến trúc/hướng đi chưa chốt. Đóng khi ADR merge vào adr-log.md."
 labels: ["decision-needed"]
 body:
+  - type: textarea
+    id: conclusion
+    attributes:
+      label: "Kết luận + khuyến nghị (đỉnh — quyết định cần chốt và phương án bạn nghiêng về)"
+      description: "Nguyên tắc Kim tự tháp (CLAUDE.md L8): nêu câu hỏi và khuyến nghị TRƯỚC khi liệt kê phương án."
+    validations:
+      required: true
   - type: input
     id: discussion_link
     attributes:
